@@ -1,0 +1,468 @@
+===== LINES STATISTICS =====
+
+1. Individual errors (run, K)
+Run 1, K1: Train_error=0.2800, Test_error=0.3600
+Run 1, K2: Train_error=0.2800, Test_error=0.3600
+Run 1, K3: Train_error=0.2933, Test_error=0.4400
+Run 1, K4: Train_error=0.2133, Test_error=0.3467
+Run 1, K5: Train_error=0.1600, Test_error=0.4133
+Run 1, K6: Train_error=0.0933, Test_error=0.3067
+Run 1, K7: Train_error=0.1467, Test_error=0.3333
+Run 1, K8: Train_error=0.0667, Test_error=0.2933
+Run 2, K1: Train_error=0.2667, Test_error=0.3067
+Run 2, K2: Train_error=0.2667, Test_error=0.3067
+Run 2, K3: Train_error=0.2000, Test_error=0.4267
+Run 2, K4: Train_error=0.2667, Test_error=0.3067
+Run 2, K5: Train_error=0.0933, Test_error=0.2800
+Run 2, K6: Train_error=0.0933, Test_error=0.2533
+Run 2, K7: Train_error=0.0133, Test_error=0.2133
+Run 2, K8: Train_error=0.0933, Test_error=0.2267
+Run 3, K1: Train_error=0.2933, Test_error=0.3867
+Run 3, K2: Train_error=0.2933, Test_error=0.3867
+Run 3, K3: Train_error=0.1467, Test_error=0.2800
+Run 3, K4: Train_error=0.2800, Test_error=0.3867
+Run 3, K5: Train_error=0.0533, Test_error=0.2400
+Run 3, K6: Train_error=0.2800, Test_error=0.3733
+Run 3, K7: Train_error=0.0667, Test_error=0.3067
+Run 3, K8: Train_error=0.0667, Test_error=0.3067
+Run 4, K1: Train_error=0.2800, Test_error=0.2800
+Run 4, K2: Train_error=0.2800, Test_error=0.2800
+Run 4, K3: Train_error=0.1467, Test_error=0.3067
+Run 4, K4: Train_error=0.1467, Test_error=0.3067
+Run 4, K5: Train_error=0.1467, Test_error=0.2800
+Run 4, K6: Train_error=0.1467, Test_error=0.2267
+Run 4, K7: Train_error=0.1200, Test_error=0.2400
+Run 4, K8: Train_error=0.1467, Test_error=0.2267
+Run 5, K1: Train_error=0.2400, Test_error=0.4133
+Run 5, K2: Train_error=0.2667, Test_error=0.4000
+Run 5, K3: Train_error=0.1067, Test_error=0.3067
+Run 5, K4: Train_error=0.2267, Test_error=0.3600
+Run 5, K5: Train_error=0.0800, Test_error=0.3200
+Run 5, K6: Train_error=0.1733, Test_error=0.3600
+Run 5, K7: Train_error=0.0667, Test_error=0.3067
+Run 5, K8: Train_error=0.1333, Test_error=0.3333
+Run 6, K1: Train_error=0.2133, Test_error=0.3600
+Run 6, K2: Train_error=0.2133, Test_error=0.3600
+Run 6, K3: Train_error=0.1200, Test_error=0.3467
+Run 6, K4: Train_error=0.2133, Test_error=0.3600
+Run 6, K5: Train_error=0.0133, Test_error=0.3467
+Run 6, K6: Train_error=0.1333, Test_error=0.3333
+Run 6, K7: Train_error=0.0133, Test_error=0.2933
+Run 6, K8: Train_error=0.0133, Test_error=0.3467
+Run 7, K1: Train_error=0.2400, Test_error=0.3600
+Run 7, K2: Train_error=0.2400, Test_error=0.3600
+Run 7, K3: Train_error=0.1600, Test_error=0.3733
+Run 7, K4: Train_error=0.1867, Test_error=0.3333
+Run 7, K5: Train_error=0.1200, Test_error=0.3867
+Run 7, K6: Train_error=0.0933, Test_error=0.2933
+Run 7, K7: Train_error=0.0667, Test_error=0.2933
+Run 7, K8: Train_error=0.1200, Test_error=0.3867
+Run 8, K1: Train_error=0.2800, Test_error=0.2800
+Run 8, K2: Train_error=0.2800, Test_error=0.2800
+Run 8, K3: Train_error=0.1867, Test_error=0.4267
+Run 8, K4: Train_error=0.2533, Test_error=0.2800
+Run 8, K5: Train_error=0.1200, Test_error=0.4133
+Run 8, K6: Train_error=0.2267, Test_error=0.3067
+Run 8, K7: Train_error=0.1067, Test_error=0.2800
+Run 8, K8: Train_error=0.1600, Test_error=0.3067
+Run 9, K1: Train_error=0.2933, Test_error=0.3067
+Run 9, K2: Train_error=0.3200, Test_error=0.3600
+Run 9, K3: Train_error=0.1333, Test_error=0.2533
+Run 9, K4: Train_error=0.2933, Test_error=0.3067
+Run 9, K5: Train_error=0.0800, Test_error=0.2667
+Run 9, K6: Train_error=0.1600, Test_error=0.2800
+Run 9, K7: Train_error=0.0400, Test_error=0.2800
+Run 9, K8: Train_error=0.0800, Test_error=0.2933
+Run 10, K1: Train_error=0.2133, Test_error=0.3733
+Run 10, K2: Train_error=0.2133, Test_error=0.3733
+Run 10, K3: Train_error=0.1600, Test_error=0.2933
+Run 10, K4: Train_error=0.2133, Test_error=0.3733
+Run 10, K5: Train_error=0.1733, Test_error=0.3200
+Run 10, K6: Train_error=0.1067, Test_error=0.2533
+Run 10, K7: Train_error=0.1600, Test_error=0.3200
+Run 10, K8: Train_error=0.0667, Test_error=0.2000
+Run 11, K1: Train_error=0.2667, Test_error=0.3600
+Run 11, K2: Train_error=0.2667, Test_error=0.3733
+Run 11, K3: Train_error=0.0933, Test_error=0.3067
+Run 11, K4: Train_error=0.0933, Test_error=0.3067
+Run 11, K5: Train_error=0.1467, Test_error=0.4000
+Run 11, K6: Train_error=0.0933, Test_error=0.3067
+Run 11, K7: Train_error=0.0800, Test_error=0.2933
+Run 11, K8: Train_error=0.0933, Test_error=0.3067
+Run 12, K1: Train_error=0.2400, Test_error=0.3733
+Run 12, K2: Train_error=0.2400, Test_error=0.3733
+Run 12, K3: Train_error=0.1467, Test_error=0.2133
+Run 12, K4: Train_error=0.1867, Test_error=0.3200
+Run 12, K5: Train_error=0.1067, Test_error=0.2667
+Run 12, K6: Train_error=0.0933, Test_error=0.2667
+Run 12, K7: Train_error=0.0800, Test_error=0.2267
+Run 12, K8: Train_error=0.0800, Test_error=0.2133
+Run 13, K1: Train_error=0.2667, Test_error=0.3067
+Run 13, K2: Train_error=0.2667, Test_error=0.3067
+Run 13, K3: Train_error=0.2400, Test_error=0.3067
+Run 13, K4: Train_error=0.2667, Test_error=0.3067
+Run 13, K5: Train_error=0.1067, Test_error=0.2133
+Run 13, K6: Train_error=0.1333, Test_error=0.2533
+Run 13, K7: Train_error=0.0000, Test_error=0.1867
+Run 13, K8: Train_error=0.0000, Test_error=0.2000
+Run 14, K1: Train_error=0.2267, Test_error=0.4133
+Run 14, K2: Train_error=0.2267, Test_error=0.4133
+Run 14, K3: Train_error=0.1067, Test_error=0.3067
+Run 14, K4: Train_error=0.2133, Test_error=0.4133
+Run 14, K5: Train_error=0.1867, Test_error=0.3600
+Run 14, K6: Train_error=0.1067, Test_error=0.3200
+Run 14, K7: Train_error=0.2000, Test_error=0.4000
+Run 14, K8: Train_error=0.1200, Test_error=0.3467
+Run 15, K1: Train_error=0.2267, Test_error=0.3600
+Run 15, K2: Train_error=0.2267, Test_error=0.3600
+Run 15, K3: Train_error=0.1467, Test_error=0.3067
+Run 15, K4: Train_error=0.1867, Test_error=0.3200
+Run 15, K5: Train_error=0.1467, Test_error=0.3067
+Run 15, K6: Train_error=0.0800, Test_error=0.2533
+Run 15, K7: Train_error=0.1333, Test_error=0.2933
+Run 15, K8: Train_error=0.1067, Test_error=0.2667
+Run 16, K1: Train_error=0.2933, Test_error=0.3333
+Run 16, K2: Train_error=0.2933, Test_error=0.3333
+Run 16, K3: Train_error=0.2800, Test_error=0.4000
+Run 16, K4: Train_error=0.2800, Test_error=0.3200
+Run 16, K5: Train_error=0.0933, Test_error=0.2933
+Run 16, K6: Train_error=0.0667, Test_error=0.2933
+Run 16, K7: Train_error=0.1467, Test_error=0.3467
+Run 16, K8: Train_error=0.0933, Test_error=0.3333
+Run 17, K1: Train_error=0.3200, Test_error=0.2667
+Run 17, K2: Train_error=0.3200, Test_error=0.2667
+Run 17, K3: Train_error=0.2133, Test_error=0.2800
+Run 17, K4: Train_error=0.3333, Test_error=0.2667
+Run 17, K5: Train_error=0.1333, Test_error=0.2800
+Run 17, K6: Train_error=0.1867, Test_error=0.2667
+Run 17, K7: Train_error=0.0667, Test_error=0.2133
+Run 17, K8: Train_error=0.0667, Test_error=0.2133
+Run 18, K1: Train_error=0.3467, Test_error=0.3467
+Run 18, K2: Train_error=0.4267, Test_error=0.3600
+Run 18, K3: Train_error=0.2000, Test_error=0.3467
+Run 18, K4: Train_error=0.3467, Test_error=0.3067
+Run 18, K5: Train_error=0.2267, Test_error=0.2933
+Run 18, K6: Train_error=0.1733, Test_error=0.4000
+Run 18, K7: Train_error=0.0667, Test_error=0.1467
+Run 18, K8: Train_error=0.0667, Test_error=0.1467
+Run 19, K1: Train_error=0.2267, Test_error=0.4133
+Run 19, K2: Train_error=0.2267, Test_error=0.4133
+Run 19, K3: Train_error=0.1600, Test_error=0.4000
+Run 19, K4: Train_error=0.1467, Test_error=0.3867
+Run 19, K5: Train_error=0.0800, Test_error=0.3200
+Run 19, K6: Train_error=0.1467, Test_error=0.3733
+Run 19, K7: Train_error=0.0800, Test_error=0.3200
+Run 19, K8: Train_error=0.0800, Test_error=0.3333
+Run 20, K1: Train_error=0.2800, Test_error=0.2800
+Run 20, K2: Train_error=0.2800, Test_error=0.2800
+Run 20, K3: Train_error=0.1600, Test_error=0.2533
+Run 20, K4: Train_error=0.2133, Test_error=0.2533
+Run 20, K5: Train_error=0.0933, Test_error=0.2133
+Run 20, K6: Train_error=0.2000, Test_error=0.2400
+Run 20, K7: Train_error=0.0800, Test_error=0.2000
+Run 20, K8: Train_error=0.0933, Test_error=0.1467
+Run 21, K1: Train_error=0.2667, Test_error=0.4533
+Run 21, K2: Train_error=0.2667, Test_error=0.4533
+Run 21, K3: Train_error=0.2667, Test_error=0.4533
+Run 21, K4: Train_error=0.1600, Test_error=0.3333
+Run 21, K5: Train_error=0.1200, Test_error=0.2667
+Run 21, K6: Train_error=0.2133, Test_error=0.3333
+Run 21, K7: Train_error=0.0400, Test_error=0.2667
+Run 21, K8: Train_error=0.1333, Test_error=0.2800
+Run 22, K1: Train_error=0.2800, Test_error=0.2800
+Run 22, K2: Train_error=0.2800, Test_error=0.2800
+Run 22, K3: Train_error=0.1467, Test_error=0.2533
+Run 22, K4: Train_error=0.2000, Test_error=0.4267
+Run 22, K5: Train_error=0.0667, Test_error=0.4133
+Run 22, K6: Train_error=0.0400, Test_error=0.4000
+Run 22, K7: Train_error=0.0400, Test_error=0.4000
+Run 22, K8: Train_error=0.0800, Test_error=0.4133
+Run 23, K1: Train_error=0.2400, Test_error=0.3867
+Run 23, K2: Train_error=0.2400, Test_error=0.3867
+Run 23, K3: Train_error=0.1867, Test_error=0.2133
+Run 23, K4: Train_error=0.1733, Test_error=0.2933
+Run 23, K5: Train_error=0.1600, Test_error=0.3600
+Run 23, K6: Train_error=0.0933, Test_error=0.2667
+Run 23, K7: Train_error=0.1067, Test_error=0.3067
+Run 23, K8: Train_error=0.0933, Test_error=0.2533
+Run 24, K1: Train_error=0.2667, Test_error=0.3200
+Run 24, K2: Train_error=0.2667, Test_error=0.3200
+Run 24, K3: Train_error=0.1733, Test_error=0.2533
+Run 24, K4: Train_error=0.2133, Test_error=0.2800
+Run 24, K5: Train_error=0.1333, Test_error=0.3067
+Run 24, K6: Train_error=0.1333, Test_error=0.3067
+Run 24, K7: Train_error=0.0800, Test_error=0.2533
+Run 24, K8: Train_error=0.1867, Test_error=0.3333
+Run 25, K1: Train_error=0.2133, Test_error=0.3867
+Run 25, K2: Train_error=0.2133, Test_error=0.3867
+Run 25, K3: Train_error=0.1200, Test_error=0.3067
+Run 25, K4: Train_error=0.2133, Test_error=0.3867
+Run 25, K5: Train_error=0.1333, Test_error=0.3200
+Run 25, K6: Train_error=0.1200, Test_error=0.3333
+Run 25, K7: Train_error=0.1600, Test_error=0.2800
+Run 25, K8: Train_error=0.0933, Test_error=0.3200
+Run 26, K1: Train_error=0.2267, Test_error=0.4533
+Run 26, K2: Train_error=0.3067, Test_error=0.3467
+Run 26, K3: Train_error=0.1600, Test_error=0.4000
+Run 26, K4: Train_error=0.1600, Test_error=0.4000
+Run 26, K5: Train_error=0.1067, Test_error=0.3867
+Run 26, K6: Train_error=0.1467, Test_error=0.3200
+Run 26, K7: Train_error=0.1067, Test_error=0.3867
+Run 26, K8: Train_error=0.0800, Test_error=0.3200
+Run 27, K1: Train_error=0.2667, Test_error=0.3467
+Run 27, K2: Train_error=0.2667, Test_error=0.3467
+Run 27, K3: Train_error=0.1200, Test_error=0.2400
+Run 27, K4: Train_error=0.2933, Test_error=0.3067
+Run 27, K5: Train_error=0.1467, Test_error=0.2667
+Run 27, K6: Train_error=0.1200, Test_error=0.2667
+Run 27, K7: Train_error=0.0800, Test_error=0.2400
+Run 27, K8: Train_error=0.0933, Test_error=0.2400
+Run 28, K1: Train_error=0.2933, Test_error=0.2800
+Run 28, K2: Train_error=0.2933, Test_error=0.2800
+Run 28, K3: Train_error=0.1733, Test_error=0.2400
+Run 28, K4: Train_error=0.2800, Test_error=0.3467
+Run 28, K5: Train_error=0.1867, Test_error=0.3333
+Run 28, K6: Train_error=0.1067, Test_error=0.1733
+Run 28, K7: Train_error=0.1333, Test_error=0.3067
+Run 28, K8: Train_error=0.1333, Test_error=0.3067
+Run 29, K1: Train_error=0.2933, Test_error=0.2533
+Run 29, K2: Train_error=0.2933, Test_error=0.2533
+Run 29, K3: Train_error=0.1333, Test_error=0.2267
+Run 29, K4: Train_error=0.2133, Test_error=0.1867
+Run 29, K5: Train_error=0.1733, Test_error=0.2400
+Run 29, K6: Train_error=0.0533, Test_error=0.1467
+Run 29, K7: Train_error=0.1067, Test_error=0.1733
+Run 29, K8: Train_error=0.1200, Test_error=0.1733
+Run 30, K1: Train_error=0.2533, Test_error=0.2933
+Run 30, K2: Train_error=0.2533, Test_error=0.2933
+Run 30, K3: Train_error=0.1467, Test_error=0.1867
+Run 30, K4: Train_error=0.1733, Test_error=0.2267
+Run 30, K5: Train_error=0.3067, Test_error=0.3467
+Run 30, K6: Train_error=0.0667, Test_error=0.1600
+Run 30, K7: Train_error=0.1200, Test_error=0.2267
+Run 30, K8: Train_error=0.0533, Test_error=0.2133
+Run 31, K1: Train_error=0.2667, Test_error=0.3333
+Run 31, K2: Train_error=0.2667, Test_error=0.3333
+Run 31, K3: Train_error=0.1733, Test_error=0.3600
+Run 31, K4: Train_error=0.2667, Test_error=0.3333
+Run 31, K5: Train_error=0.1600, Test_error=0.2933
+Run 31, K6: Train_error=0.1200, Test_error=0.3333
+Run 31, K7: Train_error=0.0933, Test_error=0.2667
+Run 31, K8: Train_error=0.1467, Test_error=0.2667
+Run 32, K1: Train_error=0.2533, Test_error=0.4267
+Run 32, K2: Train_error=0.2933, Test_error=0.3867
+Run 32, K3: Train_error=0.0800, Test_error=0.3600
+Run 32, K4: Train_error=0.0933, Test_error=0.3600
+Run 32, K5: Train_error=0.0933, Test_error=0.3600
+Run 32, K6: Train_error=0.0933, Test_error=0.3600
+Run 32, K7: Train_error=0.0800, Test_error=0.4133
+Run 32, K8: Train_error=0.0933, Test_error=0.3733
+Run 33, K1: Train_error=0.2533, Test_error=0.3067
+Run 33, K2: Train_error=0.2533, Test_error=0.3067
+Run 33, K3: Train_error=0.2533, Test_error=0.3467
+Run 33, K4: Train_error=0.2533, Test_error=0.3067
+Run 33, K5: Train_error=0.1200, Test_error=0.2800
+Run 33, K6: Train_error=0.1200, Test_error=0.2800
+Run 33, K7: Train_error=0.0533, Test_error=0.2133
+Run 33, K8: Train_error=0.1067, Test_error=0.2400
+Run 34, K1: Train_error=0.2533, Test_error=0.4000
+Run 34, K2: Train_error=0.2533, Test_error=0.4000
+Run 34, K3: Train_error=0.1600, Test_error=0.2667
+Run 34, K4: Train_error=0.1600, Test_error=0.2533
+Run 34, K5: Train_error=0.1467, Test_error=0.2800
+Run 34, K6: Train_error=0.1467, Test_error=0.2800
+Run 34, K7: Train_error=0.0933, Test_error=0.2400
+Run 34, K8: Train_error=0.0667, Test_error=0.2933
+Run 35, K1: Train_error=0.3200, Test_error=0.2267
+Run 35, K2: Train_error=0.3200, Test_error=0.2267
+Run 35, K3: Train_error=0.2000, Test_error=0.3067
+Run 35, K4: Train_error=0.2933, Test_error=0.2400
+Run 35, K5: Train_error=0.1333, Test_error=0.2267
+Run 35, K6: Train_error=0.1067, Test_error=0.2133
+Run 35, K7: Train_error=0.1200, Test_error=0.2133
+Run 35, K8: Train_error=0.0533, Test_error=0.1733
+Run 36, K1: Train_error=0.2400, Test_error=0.4400
+Run 36, K2: Train_error=0.2400, Test_error=0.4400
+Run 36, K3: Train_error=0.1200, Test_error=0.3067
+Run 36, K4: Train_error=0.2400, Test_error=0.4400
+Run 36, K5: Train_error=0.1333, Test_error=0.3067
+Run 36, K6: Train_error=0.1733, Test_error=0.4267
+Run 36, K7: Train_error=0.0267, Test_error=0.3467
+Run 36, K8: Train_error=0.1733, Test_error=0.4267
+Run 37, K1: Train_error=0.2400, Test_error=0.4267
+Run 37, K2: Train_error=0.2400, Test_error=0.4267
+Run 37, K3: Train_error=0.2400, Test_error=0.4267
+Run 37, K4: Train_error=0.1333, Test_error=0.3600
+Run 37, K5: Train_error=0.0933, Test_error=0.3067
+Run 37, K6: Train_error=0.0933, Test_error=0.3067
+Run 37, K7: Train_error=0.0533, Test_error=0.2667
+Run 37, K8: Train_error=0.0933, Test_error=0.3067
+Run 38, K1: Train_error=0.2933, Test_error=0.2800
+Run 38, K2: Train_error=0.2933, Test_error=0.2800
+Run 38, K3: Train_error=0.1867, Test_error=0.2800
+Run 38, K4: Train_error=0.3600, Test_error=0.3733
+Run 38, K5: Train_error=0.1200, Test_error=0.2667
+Run 38, K6: Train_error=0.2133, Test_error=0.2400
+Run 38, K7: Train_error=0.1333, Test_error=0.2133
+Run 38, K8: Train_error=0.0800, Test_error=0.2133
+Run 39, K1: Train_error=0.2933, Test_error=0.2933
+Run 39, K2: Train_error=0.2933, Test_error=0.2933
+Run 39, K3: Train_error=0.2133, Test_error=0.3600
+Run 39, K4: Train_error=0.3600, Test_error=0.4000
+Run 39, K5: Train_error=0.1467, Test_error=0.3067
+Run 39, K6: Train_error=0.2667, Test_error=0.3333
+Run 39, K7: Train_error=0.0533, Test_error=0.1600
+Run 39, K8: Train_error=0.0933, Test_error=0.3067
+Run 40, K1: Train_error=0.2933, Test_error=0.2933
+Run 40, K2: Train_error=0.2933, Test_error=0.2933
+Run 40, K3: Train_error=0.1467, Test_error=0.3467
+Run 40, K4: Train_error=0.2533, Test_error=0.2533
+Run 40, K5: Train_error=0.1067, Test_error=0.3600
+Run 40, K6: Train_error=0.1067, Test_error=0.3600
+Run 40, K7: Train_error=0.0533, Test_error=0.3333
+Run 40, K8: Train_error=0.0533, Test_error=0.3200
+Run 41, K1: Train_error=0.2400, Test_error=0.3200
+Run 41, K2: Train_error=0.2400, Test_error=0.3200
+Run 41, K3: Train_error=0.2133, Test_error=0.3333
+Run 41, K4: Train_error=0.2400, Test_error=0.3200
+Run 41, K5: Train_error=0.1733, Test_error=0.2933
+Run 41, K6: Train_error=0.2133, Test_error=0.3333
+Run 41, K7: Train_error=0.1067, Test_error=0.2400
+Run 41, K8: Train_error=0.0800, Test_error=0.2667
+Run 42, K1: Train_error=0.2000, Test_error=0.4000
+Run 42, K2: Train_error=0.2000, Test_error=0.4000
+Run 42, K3: Train_error=0.0533, Test_error=0.2933
+Run 42, K4: Train_error=0.0533, Test_error=0.2933
+Run 42, K5: Train_error=0.0533, Test_error=0.2667
+Run 42, K6: Train_error=0.0533, Test_error=0.2800
+Run 42, K7: Train_error=0.0533, Test_error=0.3200
+Run 42, K8: Train_error=0.0533, Test_error=0.2800
+Run 43, K1: Train_error=0.2267, Test_error=0.3733
+Run 43, K2: Train_error=0.2267, Test_error=0.3733
+Run 43, K3: Train_error=0.1600, Test_error=0.2933
+Run 43, K4: Train_error=0.1333, Test_error=0.3600
+Run 43, K5: Train_error=0.1333, Test_error=0.3600
+Run 43, K6: Train_error=0.1333, Test_error=0.3600
+Run 43, K7: Train_error=0.0933, Test_error=0.2800
+Run 43, K8: Train_error=0.1333, Test_error=0.3600
+Run 44, K1: Train_error=0.2133, Test_error=0.3867
+Run 44, K2: Train_error=0.2133, Test_error=0.3867
+Run 44, K3: Train_error=0.1200, Test_error=0.3600
+Run 44, K4: Train_error=0.2133, Test_error=0.3867
+Run 44, K5: Train_error=0.2800, Test_error=0.4533
+Run 44, K6: Train_error=0.1200, Test_error=0.3733
+Run 44, K7: Train_error=0.1067, Test_error=0.3600
+Run 44, K8: Train_error=0.1200, Test_error=0.3333
+Run 45, K1: Train_error=0.2400, Test_error=0.3733
+Run 45, K2: Train_error=0.2400, Test_error=0.3733
+Run 45, K3: Train_error=0.1200, Test_error=0.2667
+Run 45, K4: Train_error=0.2400, Test_error=0.3733
+Run 45, K5: Train_error=0.1067, Test_error=0.2933
+Run 45, K6: Train_error=0.1067, Test_error=0.2800
+Run 45, K7: Train_error=0.0667, Test_error=0.2533
+Run 45, K8: Train_error=0.1200, Test_error=0.2800
+Run 46, K1: Train_error=0.2133, Test_error=0.4000
+Run 46, K2: Train_error=0.2133, Test_error=0.4000
+Run 46, K3: Train_error=0.1867, Test_error=0.3467
+Run 46, K4: Train_error=0.2133, Test_error=0.4000
+Run 46, K5: Train_error=0.1200, Test_error=0.3200
+Run 46, K6: Train_error=0.1067, Test_error=0.3333
+Run 46, K7: Train_error=0.1733, Test_error=0.2933
+Run 46, K8: Train_error=0.1200, Test_error=0.3600
+Run 47, K1: Train_error=0.2133, Test_error=0.3867
+Run 47, K2: Train_error=0.2133, Test_error=0.3867
+Run 47, K3: Train_error=0.2000, Test_error=0.3733
+Run 47, K4: Train_error=0.2133, Test_error=0.3867
+Run 47, K5: Train_error=0.1467, Test_error=0.3467
+Run 47, K6: Train_error=0.1600, Test_error=0.3733
+Run 47, K7: Train_error=0.1200, Test_error=0.3467
+Run 47, K8: Train_error=0.1333, Test_error=0.3600
+Run 48, K1: Train_error=0.2667, Test_error=0.3467
+Run 48, K2: Train_error=0.2667, Test_error=0.3467
+Run 48, K3: Train_error=0.2000, Test_error=0.3600
+Run 48, K4: Train_error=0.2667, Test_error=0.3467
+Run 48, K5: Train_error=0.2000, Test_error=0.4133
+Run 48, K6: Train_error=0.1867, Test_error=0.3600
+Run 48, K7: Train_error=0.1333, Test_error=0.3067
+Run 48, K8: Train_error=0.1600, Test_error=0.3200
+Run 49, K1: Train_error=0.2667, Test_error=0.3333
+Run 49, K2: Train_error=0.2667, Test_error=0.3333
+Run 49, K3: Train_error=0.1600, Test_error=0.4667
+Run 49, K4: Train_error=0.1733, Test_error=0.3200
+Run 49, K5: Train_error=0.0533, Test_error=0.3600
+Run 49, K6: Train_error=0.1600, Test_error=0.3467
+Run 49, K7: Train_error=0.0800, Test_error=0.3467
+Run 49, K8: Train_error=0.0667, Test_error=0.2133
+Run 50, K1: Train_error=0.1867, Test_error=0.4000
+Run 50, K2: Train_error=0.1867, Test_error=0.4000
+Run 50, K3: Train_error=0.1867, Test_error=0.4000
+Run 50, K4: Train_error=0.1867, Test_error=0.4000
+Run 50, K5: Train_error=0.1867, Test_error=0.3733
+Run 50, K6: Train_error=0.1200, Test_error=0.3333
+Run 50, K7: Train_error=0.1200, Test_error=0.3200
+Run 50, K8: Train_error=0.1200, Test_error=0.3467
+
+2. Per-run averages
+Run 1: Train_error=0.1917, Test_error=0.3567
+Run 2: Train_error=0.1617, Test_error=0.2900
+Run 3: Train_error=0.1850, Test_error=0.3333
+Run 4: Train_error=0.1767, Test_error=0.2683
+Run 5: Train_error=0.1617, Test_error=0.3500
+Run 6: Train_error=0.1167, Test_error=0.3433
+Run 7: Train_error=0.1533, Test_error=0.3483
+Run 8: Train_error=0.2017, Test_error=0.3217
+Run 9: Train_error=0.1750, Test_error=0.2933
+Run 10: Train_error=0.1633, Test_error=0.3133
+Run 11: Train_error=0.1417, Test_error=0.3317
+Run 12: Train_error=0.1467, Test_error=0.2817
+Run 13: Train_error=0.1600, Test_error=0.2600
+Run 14: Train_error=0.1733, Test_error=0.3717
+Run 15: Train_error=0.1567, Test_error=0.3083
+Run 16: Train_error=0.1933, Test_error=0.3317
+Run 17: Train_error=0.2050, Test_error=0.2567
+Run 18: Train_error=0.2317, Test_error=0.2933
+Run 19: Train_error=0.1433, Test_error=0.3700
+Run 20: Train_error=0.1750, Test_error=0.2333
+Run 21: Train_error=0.1833, Test_error=0.3550
+Run 22: Train_error=0.1417, Test_error=0.3583
+Run 23: Train_error=0.1617, Test_error=0.3083
+Run 24: Train_error=0.1817, Test_error=0.2967
+Run 25: Train_error=0.1583, Test_error=0.3400
+Run 26: Train_error=0.1617, Test_error=0.3767
+Run 27: Train_error=0.1733, Test_error=0.2817
+Run 28: Train_error=0.2000, Test_error=0.2833
+Run 29: Train_error=0.1733, Test_error=0.2067
+Run 30: Train_error=0.1717, Test_error=0.2433
+Run 31: Train_error=0.1867, Test_error=0.3150
+Run 32: Train_error=0.1350, Test_error=0.3800
+Run 33: Train_error=0.1767, Test_error=0.2850
+Run 34: Train_error=0.1600, Test_error=0.3017
+Run 35: Train_error=0.1933, Test_error=0.2283
+Run 36: Train_error=0.1683, Test_error=0.3917
+Run 37: Train_error=0.1483, Test_error=0.3533
+Run 38: Train_error=0.2100, Test_error=0.2683
+Run 39: Train_error=0.2150, Test_error=0.3067
+Run 40: Train_error=0.1633, Test_error=0.3200
+Run 41: Train_error=0.1883, Test_error=0.3033
+Run 42: Train_error=0.0900, Test_error=0.3167
+Run 43: Train_error=0.1550, Test_error=0.3450
+Run 44: Train_error=0.1733, Test_error=0.3800
+Run 45: Train_error=0.1550, Test_error=0.3117
+Run 46: Train_error=0.1683, Test_error=0.3567
+Run 47: Train_error=0.1750, Test_error=0.3700
+Run 48: Train_error=0.2100, Test_error=0.3500
+Run 49: Train_error=0.1533, Test_error=0.3400
+Run 50: Train_error=0.1617, Test_error=0.3717
+
+3. Per-K averages over all runs
+K1: Train_error=0.2573, Test_error=0.3496
+K2: Train_error=0.2624, Test_error=0.3480
+K3: Train_error=0.1680, Test_error=0.3240
+K4: Train_error=0.2197, Test_error=0.3331
+K5: Train_error=0.1320, Test_error=0.3184
+K6: Train_error=0.1336, Test_error=0.3035
+K7: Train_error=0.0904, Test_error=0.2813
+K8: Train_error=0.0976, Test_error=0.2864
+
+4. Total averages
+Train_error=0.1701, Test_error=0.3180
